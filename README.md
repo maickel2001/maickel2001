@@ -48,7 +48,7 @@ Je conçois des applications iOS, des sites et des applications web, et des outi
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**CREE 2GK**](https://github.com/maickel2001/new) | Boutique de produits numériques (cartes gaming, streaming…) avec panier, API REST et paiement | PHP · MySQL · JavaScript |
+| [**CREE 2GK**](https://github.com/maickel2001/cree2gk-ecommerce) | Boutique de produits numériques (cartes gaming, streaming…) avec panier, API REST et paiement | PHP · MySQL · JavaScript |
 | [**Site Comptable**](https://github.com/maickel2001/site-comptable) | Site vitrine « comptable & développeur web », responsive et animé | HTML · CSS · JavaScript |
 | [**Sitebolt**](https://github.com/maickel2001/sitebolt) | Site vitrine multipage : services, portfolio, témoignages, chatbot | Vite · HTML · CSS · JS |
 | [**BACKSTAGE, visuels**](https://github.com/maickel2001/backstage-video) | Images promotionnelles d'un jeu de simulation de carrière musicale | Direction artistique |
